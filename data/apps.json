@@ -1,0 +1,83 @@
+[
+  {
+    "id": "hdrezka-app",
+    "name": "HDrezka App",
+    "packageName": "com.falcofemoralis.hdrezkaapp",
+    "category": "online-cinema",
+    "tvBanner": "assets/icons/hdrezka-app-banner.png",
+    "source": {
+      "type": "hosted",
+      "status": "local",
+      "file": "HDrezka_App_2.2.5__45_.apk",
+      "referencePage": "https://4pda.to/forum/index.php?showtopic=1028761",
+      "redistributionPermission": null
+    },
+    "apk": {
+      "version": "2.2.5",
+      "versionCode": 45,
+      "minSdk": 23,
+      "nativeAbis": [],
+      "tvLauncher": true,
+      "size": 13160657,
+      "sha256": "c2641554bffcd4049ed0c4a2a2d706c086c65afbe6dcd073a0c34af856db8f72",
+      "certificateSha256": "c2b9c67fc97bd3462822c360a848a8a4eb0cc61d12cd89e0bf22a6c11f393716",
+      "signatureSchemes": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "hdrezka-tv",
+    "name": "HDrezka TV",
+    "packageName": "ru.astroapps.hdrezka",
+    "category": "online-cinema",
+    "tvBanner": "assets/icons/hdrezka-tv-banner.png",
+    "source": {
+      "type": "hosted",
+      "status": "local",
+      "file": "HDrezkaTV_v1.4.0.apk",
+      "referencePage": "https://4pda.to/forum/index.php?showtopic=1106371",
+      "redistributionPermission": null
+    },
+    "apk": {
+      "version": "1.4.0",
+      "versionCode": 10,
+      "minSdk": 24,
+      "nativeAbis": [
+        "armeabi-v7a",
+        "arm64-v8a",
+        "x86",
+        "x86_64"
+      ],
+      "tvLauncher": true,
+      "size": 5247820,
+      "sha256": "f4211fd5e2e9fd4c801b41b9051be6f23d88c689c03dc21fbf008b87a9ed3268",
+      "certificateSha256": "00e6e53e858367a9d0f01c54da7d79abec529b470d01de86fa2041160289b859",
+      "signatureSchemes": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "rezka",
+    "name": "Rezka",
+    "packageName": "app.rezka.tv",
+    "category": "online-cinema",
+    "source": {
+      "type": "github",
+      "repository": "lastrowcritic/rezka-android",
+      "assetPattern": "^Rezka-[0-9]+(?:[.][0-9]+)+[.]apk$"
+    },
+    "release": {
+      "tag": "v1.2.0",
+      "page": "https://github.com/lastrowcritic/rezka-android/releases/tag/v1.2.0",
+      "publishedAt": "2026-11-23T16:26:14Z",
+      "prerelease": false,
+      "file": "Rezka-1.2.0.apk",
+      "url": "https://github.com/lastrowcritic/rezka-android/releases/download/v1.2.0/Rezka-1.2.0.apk",
+      "size": 24356131,
+      "githubDigest": "sha256:ef5c48a755d3095044e66dfccf4a0d478d09631714b65b632baad9252b93351a"
+    }
+  }
+]
