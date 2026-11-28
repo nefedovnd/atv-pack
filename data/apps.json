@@ -1,5 +1,127 @@
 [
   {
+    "id": "smarttube",
+    "name": "SmartTube",
+    "description": "Видео YouTube на большом экране с навигацией пультом.",
+    "category": "youtube",
+    "website": "https://smarttubeapp.github.io/ru/",
+    "source": {
+      "type": "github",
+      "repository": "yuliskov/SmartTube",
+      "rules": [
+        {
+          "pattern": "^SmartTube_(?<label>stable|beta)_(?<version>[0-9.]+)_(?<arch>arm64-v8a|armeabi-v7a|universal|x86_64|x86)\\.apk$"
+        }
+      ]
+    },
+    "recommended": true,
+    "license": {
+      "spdx": "MIT",
+      "source": "https://github.com/yuliskov/SmartTube/tree/master/smarttubetv",
+      "url": "https://github.com/yuliskov/SmartTube/blob/master/LICENSE"
+    },
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma TV",
+    "description": "Каталог фильмов и сериалов с интерфейсом для Android TV.",
+    "category": "online-cinema",
+    "website": "https://github.com/Sheinices/Prisma_TV",
+    "source": {
+      "type": "github",
+      "repository": "Sheinices/Prisma_TV",
+      "rules": [
+        {
+          "pattern": "^Prisma[.]v(?<version>[0-9.]+)[.]apk$"
+        }
+      ]
+    },
+    "recommended": false,
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "happ",
+    "name": "Happ",
+    "description": "Сетевой клиент для подключения к собственному прокси-серверу.",
+    "category": "network",
+    "website": "https://github.com/Happ-proxy/happ-android",
+    "source": {
+      "type": "github",
+      "repository": "Happ-proxy/happ-android",
+      "rules": [
+        {
+          "pattern": "^Happ[.]apk$",
+          "arch": "Universal"
+        },
+        {
+          "pattern": "^Happ_beta[.]apk$",
+          "channel": "beta"
+        }
+      ]
+    },
+    "recommended": false,
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "seena",
+    "name": "Seena",
+    "description": "Поиск фильмов и сериалов на телефоне и телевизоре.",
+    "category": "online-cinema",
+    "website": "https://seena.tv/",
+    "source": {
+      "type": "external",
+      "kind": "seena",
+      "manifest": "https://seena.tv/updates/release-info.json"
+    },
+    "recommended": false,
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "lazymedia",
+    "name": "LazyMedia Deluxe",
+    "description": "Поиск видео в онлайн-каталогах с управлением с пульта.",
+    "category": "online-cinema",
+    "website": "https://lazycatsoftware.com/",
+    "source": {
+      "type": "external",
+      "kind": "github-file",
+      "repository": "lazycatsoft/lmd",
+      "branch": "master",
+      "path": "apks/LazyMediaDeluxe.apk"
+    },
+    "recommended": false,
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "televizo",
+    "name": "Televizo",
+    "description": "IPTV-плеер для ваших плейлистов и телепрограммы.",
+    "category": "iptv",
+    "website": "https://televizo.net/",
+    "source": {
+      "type": "external",
+      "kind": "apk",
+      "url": "https://files.televizo.net/televizo-default.apk"
+    },
+    "recommended": true,
+    "addedAt": "2026-11-28"
+  },
+  {
+    "id": "send-files-to-tv",
+    "name": "Send Files to TV",
+    "description": "Передача файлов между телефоном и телевизором по домашней сети.",
+    "category": "files",
+    "website": "https://www.sendfilestotv.app/",
+    "source": {
+      "type": "external",
+      "kind": "store",
+      "url": "https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv"
+    },
+    "recommended": true,
+    "addedAt": "2026-11-28"
+  },
+  {
     "id": "hdrezka-app",
     "name": "HDrezka App",
     "packageName": "com.falcofemoralis.hdrezkaapp",
@@ -37,7 +159,11 @@
       "page": "https://github.com/nefedovnd/atv-apk/releases/tag/hdrezka-app/45",
       "file": "HDrezka_App_2.2.5__45_.apk",
       "url": "https://github.com/nefedovnd/atv-apk/releases/download/hdrezka-app/45/HDrezka_App_2.2.5__45_.apk"
-    }
+    },
+    "description": "Фильмы и сериалы HDRezka с доступом к личному аккаунту.",
+    "website": "https://4pda.to/forum/index.php?showtopic=1028761",
+    "recommended": false,
+    "addedAt": "2026-11-28"
   },
   {
     "id": "hdrezka-tv",
@@ -81,7 +207,11 @@
       "page": "https://github.com/nefedovnd/atv-apk/releases/tag/hdrezka-tv/10",
       "file": "HDrezkaTV_v1.4.0.apk",
       "url": "https://github.com/nefedovnd/atv-apk/releases/download/hdrezka-tv/10/HDrezkaTV_v1.4.0.apk"
-    }
+    },
+    "description": "Клиент AstroApps для просмотра HDRezka на телевизоре.",
+    "website": "https://4pda.to/forum/index.php?showtopic=1106371",
+    "recommended": false,
+    "addedAt": "2026-11-28"
   },
   {
     "id": "rezka",
@@ -91,7 +221,12 @@
     "source": {
       "type": "github",
       "repository": "lastrowcritic/rezka-android",
-      "assetPattern": "^Rezka-[0-9]+(?:[.][0-9]+)+[.]apk$"
+      "assetPattern": "^Rezka-[0-9]+(?:[.][0-9]+)+[.]apk$",
+      "rules": [
+        {
+          "pattern": "^Rezka-[0-9]+(?:[.][0-9]+)+[.]apk$"
+        }
+      ]
     },
     "release": {
       "tag": "v1.2.0",
@@ -102,6 +237,10 @@
       "url": "https://github.com/lastrowcritic/rezka-android/releases/download/v1.2.0/Rezka-1.2.0.apk",
       "size": 24356131,
       "githubDigest": "sha256:ef5c48a755d3095044e66dfccf4a0d478d09631714b65b632baad9252b93351a"
-    }
+    },
+    "description": "Клиент HDRezka для Android TV с поиском и историей просмотра.",
+    "website": "https://github.com/lastrowcritic/rezka-android",
+    "recommended": false,
+    "addedAt": "2026-11-28"
   }
 ]

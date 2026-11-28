@@ -1,0 +1,385 @@
+{
+  "smarttube": {
+    "stable": [
+      {
+        "version": "32.80",
+        "date": "2026-11-19T13:56:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26782777,
+        "sha256": "c1e1dfdf51aeadf7dc90a27ee2e28bd885dad6a4991d4b8084045a4e3a8f7ad4"
+      },
+      {
+        "version": "32.80",
+        "date": "2026-11-19T13:56:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25569109,
+        "sha256": "f90eea37b474f848ba37e8bfc37df5ab31517aa41e12d0d38e185e62378488b8"
+      },
+      {
+        "version": "32.80",
+        "date": "2026-11-19T13:56:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_universal.apk",
+        "arch": "Universal",
+        "size": 35445185,
+        "sha256": "a91a1412dc43a2ae4fd2a1ab836fcbb9a0196cf45df17d3ee5d69ef491a4f28a"
+      },
+      {
+        "version": "32.80",
+        "date": "2026-11-19T13:56:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_x86.apk",
+        "arch": "x86",
+        "size": 28447492,
+        "sha256": "bc0457a71df784febebf74735c1e0b2db272da65a23d5708e0e50f09d6911282"
+      },
+      {
+        "version": "32.71",
+        "date": "2026-11-06T12:00:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.71s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.71s/SmartTube_stable_32.71_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26731385,
+        "sha256": "6a799a129015e772d231440f4e3ad919f643164a0fdeb76ecb202bf3afb3db52"
+      },
+      {
+        "version": "32.71",
+        "date": "2026-11-06T12:00:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.71s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.71s/SmartTube_stable_32.71_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25517725,
+        "sha256": "288e8caaa11417f6b64d2a7f906cead85c0b8a9bb5904753d7cb4f79d117d023"
+      },
+      {
+        "version": "32.71",
+        "date": "2026-11-06T12:00:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.71s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.71s/SmartTube_stable_32.71_universal.apk",
+        "arch": "Universal",
+        "size": 35393792,
+        "sha256": "6d1819b88ed7b03a61fac0b58d3e14197fab9eb7d42905bd93913da58f1adc2b"
+      },
+      {
+        "version": "32.71",
+        "date": "2026-11-06T12:00:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.71s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.71s/SmartTube_stable_32.71_x86.apk",
+        "arch": "x86",
+        "size": 28396106,
+        "sha256": "16bccb10ab894a2201cab281bc4bcc838804c6d6a8065be591d1b29a0018178d"
+      }
+    ],
+    "beta": [
+      {
+        "version": "32.85",
+        "date": "2026-11-27T01:11:24Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.85",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.85/SmartTube_beta_32.85_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26812689,
+        "sha256": "a8108b7eeca44287a0000983fb72bcfd512a76c4bf1cad66df1b6d9ce4c45ac1"
+      },
+      {
+        "version": "32.85",
+        "date": "2026-11-27T01:11:24Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.85",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.85/SmartTube_beta_32.85_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25599023,
+        "sha256": "c3fd0876f3f547b8f66f87866b048a1e446b5329f0f739872f0e22fe129dd8c2"
+      },
+      {
+        "version": "32.85",
+        "date": "2026-11-27T01:11:24Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.85",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.85/SmartTube_beta_32.85_universal.apk",
+        "arch": "Universal",
+        "size": 35475086,
+        "sha256": "217e79f76cf1b3378ed6a00b671514b98f6f13cc3fa60fc837b210d178feec3f"
+      },
+      {
+        "version": "32.85",
+        "date": "2026-11-27T01:11:24Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.85",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.85/SmartTube_beta_32.85_x86.apk",
+        "arch": "x86",
+        "size": 28477406,
+        "sha256": "905a71782c6e9964a9f2d1ace26a9301de004249b0718d2c4eb32e9a4f04383e"
+      },
+      {
+        "version": "32.83",
+        "date": "2026-11-24T08:02:43Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.83",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.83/SmartTube_beta_32.83_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26808543,
+        "sha256": "759de150031939564da2bef909e4f00e2775f98efedd103e601d979db2c20c0d"
+      },
+      {
+        "version": "32.83",
+        "date": "2026-11-24T08:02:43Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.83",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.83/SmartTube_beta_32.83_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25594872,
+        "sha256": "31399dd19b7fb7f023ccea6f22fac613b430671b8a0dcd43ab0eb06169cfec9c"
+      },
+      {
+        "version": "32.83",
+        "date": "2026-11-24T08:02:43Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.83",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.83/SmartTube_beta_32.83_universal.apk",
+        "arch": "Universal",
+        "size": 35470951,
+        "sha256": "8bf70f1b1342d5eb4aa21bacf7f137bc47855f4e6e497564de8182c6e479189f"
+      },
+      {
+        "version": "32.83",
+        "date": "2026-11-24T08:02:43Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.83",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.83/SmartTube_beta_32.83_x86.apk",
+        "arch": "x86",
+        "size": 28473266,
+        "sha256": "6540148a973700d789d63731da501d9894158cfc04853dbfaf4e71126213f68a"
+      }
+    ],
+    "prerelease": []
+  },
+  "prisma": {
+    "stable": [
+      {
+        "version": "1.4.1",
+        "date": "2026-11-01T09:48:36Z",
+        "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.1",
+        "url": "https://github.com/Sheinices/Prisma_TV/releases/download/v1.4.1/Prisma.v1.4.1.apk",
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 52327999,
+        "sha256": "4a3578aeb02bdc2dc94a2237612cec160d2e2267fc833b1f9593df6ae0c20f0b",
+        "minSdk": 16,
+        "packageName": "top.rootu.prisma",
+        "versionCode": 109
+      },
+      {
+        "version": "1.4.0",
+        "date": "2026-10-27T14:50:03Z",
+        "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.0",
+        "url": "https://github.com/Sheinices/Prisma_TV/releases/download/v1.4.0/Prisma.v1.4.0.apk",
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 52327519,
+        "sha256": "26fa49e4eb7fadc10c6cb1f3ac8a1d774e14ee8dd1dca185a9db6b311b2d0977",
+        "minSdk": 16,
+        "packageName": "top.rootu.prisma",
+        "versionCode": 108
+      }
+    ],
+    "beta": [],
+    "prerelease": [
+      {
+        "version": "0.6.5",
+        "date": "2025-02-21T12:07:16Z",
+        "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v0.6.5",
+        "url": "https://github.com/Sheinices/Prisma_TV/releases/download/v0.6.5/Prisma.v0.6.5.apk",
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 16310673,
+        "sha256": null,
+        "minSdk": 24,
+        "packageName": "top.rootu.prisma",
+        "versionCode": 51
+      }
+    ]
+  },
+  "happ": {
+    "stable": [
+      {
+        "version": "4.12.0",
+        "date": "2026-11-20T06:41:52Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.12.0",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.12.0/Happ.apk",
+        "arch": "Universal",
+        "size": 69357640,
+        "sha256": "9f66338c6e93a007f51b2daab0fd22b9ca5073aec2317c3adfa4c028de46fe67"
+      },
+      {
+        "version": "4.11.2",
+        "date": "2026-11-16T07:26:25Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.11.2",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.11.2/Happ.apk",
+        "arch": "Universal",
+        "size": 69352837,
+        "sha256": "c52aa9f972e43b8bb99bc7a5e499e989d858b4b1d8f4870b9e1b30fd5cbfb998"
+      }
+    ],
+    "beta": [
+      {
+        "version": "4.13.0",
+        "date": "2026-11-27T06:30:10Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.13.0/Happ_beta.apk",
+        "arch": "arm64-v8a / armeabi-v7a",
+        "size": 69536902,
+        "sha256": "a43952f87ad400b92dbb6fac43cc7325977d6af12d59dba72ee03d6c0557b8e8",
+        "minSdk": 24,
+        "packageName": "su.happ.proxyutility",
+        "versionCode": 1773
+      },
+      {
+        "version": "4.12.0",
+        "date": "2026-11-20T06:41:52Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.12.0",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.12.0/Happ_beta.apk",
+        "arch": "arm64-v8a / armeabi-v7a",
+        "size": 69357640,
+        "sha256": "9f66338c6e93a007f51b2daab0fd22b9ca5073aec2317c3adfa4c028de46fe67",
+        "minSdk": 24,
+        "packageName": "su.happ.proxyutility",
+        "versionCode": 1759
+      }
+    ],
+    "prerelease": []
+  },
+  "seena": {
+    "stable": [
+      {
+        "version": "1.9.9",
+        "date": "2026-11-15T14:04:01.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.9.apk",
+        "arch": "Universal",
+        "size": 83139767,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.9",
+        "date": "2026-11-15T14:04:03.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.9-arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 30817227,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.9",
+        "date": "2026-11-15T14:04:01.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.9-armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 31205995,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.9",
+        "date": "2026-11-15T14:04:03.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.9-x86_64.apk",
+        "arch": "x86_64",
+        "size": 32557989,
+        "minSdk": 24
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  },
+  "lazymedia": {
+    "stable": [
+      {
+        "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/c1b600ff5d3b9facb0db5612360a5a641599e2af/apks/LazyMediaDeluxe.apk",
+        "packageName": "com.lazycatsoftware.lmd",
+        "versionCode": 3481,
+        "version": "3.481",
+        "minSdk": 17,
+        "arch": "Universal",
+        "size": 11188825,
+        "sha256": "0fa70180fc4751307b6845f826ee312b5d7dfd31850d714f84cf1dda3c8ffd28",
+        "date": "2026-11-25T18:28:23Z"
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  },
+  "televizo": {
+    "stable": [
+      {
+        "url": "https://files.televizo.net/televizo-default.apk",
+        "packageName": "com.ottplay.ottplay",
+        "versionCode": 635,
+        "version": "1.9.9.44-d",
+        "minSdk": 23,
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 31744753,
+        "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
+        "etag": null,
+        "date": null
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  },
+  "send-files-to-tv": {
+    "stable": [],
+    "beta": [],
+    "prerelease": []
+  },
+  "hdrezka-app": {
+    "stable": [
+      {
+        "version": "2.2.5",
+        "date": "2026-11-28T09:23:53Z",
+        "url": "https://github.com/nefedovnd/atv-apk/releases/download/hdrezka-app/45/HDrezka_App_2.2.5__45_.apk",
+        "page": "https://github.com/nefedovnd/atv-apk/releases/tag/hdrezka-app/45",
+        "size": 13160657,
+        "arch": "Universal",
+        "sha256": "c2641554bffcd4049ed0c4a2a2d706c086c65afbe6dcd073a0c34af856db8f72",
+        "minSdk": 23
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  },
+  "hdrezka-tv": {
+    "stable": [
+      {
+        "version": "1.4.0",
+        "date": "2026-11-28T09:23:58Z",
+        "url": "https://github.com/nefedovnd/atv-apk/releases/download/hdrezka-tv/10/HDrezkaTV_v1.4.0.apk",
+        "page": "https://github.com/nefedovnd/atv-apk/releases/tag/hdrezka-tv/10",
+        "size": 5247820,
+        "arch": "armeabi-v7a / arm64-v8a / x86 / x86_64",
+        "sha256": "f4211fd5e2e9fd4c801b41b9051be6f23d88c689c03dc21fbf008b87a9ed3268",
+        "minSdk": 24
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  },
+  "rezka": {
+    "stable": [
+      {
+        "version": "1.2.0",
+        "date": "2026-11-23T16:26:14Z",
+        "page": "https://github.com/lastrowcritic/rezka-android/releases/tag/v1.2.0",
+        "url": "https://github.com/lastrowcritic/rezka-android/releases/download/v1.2.0/Rezka-1.2.0.apk",
+        "arch": "Universal",
+        "size": 24356131,
+        "sha256": "ef5c48a755d3095044e66dfccf4a0d478d09631714b65b632baad9252b93351a",
+        "minSdk": 24,
+        "packageName": "app.rezka.tv",
+        "versionCode": 4
+      },
+      {
+        "version": "1.1.1",
+        "date": "2026-11-16T13:55:27Z",
+        "page": "https://github.com/lastrowcritic/rezka-android/releases/tag/v1.1.1",
+        "url": "https://github.com/lastrowcritic/rezka-android/releases/download/v1.1.1/Rezka-1.1.1.apk",
+        "arch": "Universal",
+        "size": 24323076,
+        "sha256": "39d211f9ef76a37ae6a642e6701729789181841fcf6645f30f3e952141676dea",
+        "minSdk": 24,
+        "packageName": "app.rezka.tv",
+        "versionCode": 3
+      }
+    ],
+    "beta": [],
+    "prerelease": []
+  }
+}

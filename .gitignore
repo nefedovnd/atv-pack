@@ -1,3 +1,5 @@
 .codex-attachments/
 local-apks/
 *.apk
+dist/
+node_modules/

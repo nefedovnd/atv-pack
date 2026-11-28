@@ -1,0 +1,22 @@
+{
+  "name": "ATV PACK",
+  "url": "https://nefedovnd.github.io/atv-pack/",
+  "downloaderCode": null,
+  "newDays": 14,
+  "updatedDays": 30,
+  "categories": {
+    "youtube": "YouTube",
+    "online-cinema": "Онлайн-кинотеатры",
+    "iptv": "IPTV и телевидение",
+    "torrent": "Торрент-стриминг",
+    "players": "Медиаплееры",
+    "network": "VPN и сетевые инструменты",
+    "files": "Файловые менеджеры",
+    "launchers": "Лаунчеры",
+    "system": "Системные утилиты",
+    "stores": "Магазины приложений",
+    "browsers": "Браузеры",
+    "music": "Музыка",
+    "other": "Другие приложения"
+  }
+}
