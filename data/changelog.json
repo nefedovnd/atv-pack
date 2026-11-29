@@ -1,5 +1,12 @@
 [
   {
+    "appId": "lazymedia",
+    "channel": "stable",
+    "version": "3.482",
+    "date": "2026-11-29T07:40:38.731Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/6a4cdebcbf5ead41e483540a0f0140936a5cb2e0/apks/LazyMediaDeluxe.apk"
+  },
+  {
     "appId": "rezka",
     "channel": "stable",
     "version": "1.2.0",
