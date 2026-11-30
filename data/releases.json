@@ -76,6 +76,42 @@
     ],
     "beta": [
       {
+        "version": "32.86",
+        "date": "2026-11-29T22:35:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.86",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.86/SmartTube_beta_32.86_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26829904,
+        "sha256": "a24a41d714284221ef89e9d54b24da9abac1686ac579eb0ea876bd5ec9c42a71"
+      },
+      {
+        "version": "32.86",
+        "date": "2026-11-29T22:35:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.86",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.86/SmartTube_beta_32.86_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25616228,
+        "sha256": "010d5104112ec4fcce043e68be328b4e0ea9dafc12c79ea1581d91db663bcf98"
+      },
+      {
+        "version": "32.86",
+        "date": "2026-11-29T22:35:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.86",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.86/SmartTube_beta_32.86_universal.apk",
+        "arch": "Universal",
+        "size": 35492298,
+        "sha256": "753f1a966abc60a187ce79a1409492e91c3ae00fda03a604a46b308836d98efa"
+      },
+      {
+        "version": "32.86",
+        "date": "2026-11-29T22:35:02Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.86",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.86/SmartTube_beta_32.86_x86.apk",
+        "arch": "x86",
+        "size": 28494619,
+        "sha256": "53b0f25bf4bd499006465a59111a88fda27079e26b4c2cfa77088fea9883f5cf"
+      },
+      {
         "version": "32.85",
         "date": "2026-11-27T01:11:24Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.85",
@@ -195,6 +231,15 @@
   },
   "happ": {
     "stable": [
+      {
+        "version": "4.13.0",
+        "date": "2026-11-27T06:30:10Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.13.0/Happ.apk",
+        "arch": "Universal",
+        "size": 69536902,
+        "sha256": "a43952f87ad400b92dbb6fac43cc7325977d6af12d59dba72ee03d6c0557b8e8"
+      },
       {
         "version": "4.12.0",
         "date": "2026-11-20T06:41:52Z",
@@ -321,7 +366,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-11-29T20:02:59.000Z"
+        "date": "2026-11-30T08:41:03.000Z"
       }
     ],
     "beta": [],

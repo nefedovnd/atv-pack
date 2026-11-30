@@ -1,5 +1,19 @@
 [
   {
+    "appId": "happ",
+    "channel": "stable",
+    "version": "4.13.0",
+    "date": "2026-11-30T08:40:56.013Z",
+    "url": "https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0"
+  },
+  {
+    "appId": "smarttube",
+    "channel": "beta",
+    "version": "32.86",
+    "date": "2026-11-30T08:40:53.571Z",
+    "url": "https://github.com/yuliskov/SmartTube/releases/tag/32.86"
+  },
+  {
     "appId": "lazymedia",
     "channel": "stable",
     "version": "3.482",
