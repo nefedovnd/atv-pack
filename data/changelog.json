@@ -1,5 +1,19 @@
 [
   {
+    "appId": "lazymedia",
+    "channel": "stable",
+    "version": "3.483",
+    "date": "2026-12-02T03:00:17.965Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/2bfdadc2a26415b3e6f5e9921a4ca722a1ac82b8/apks/LazyMediaDeluxe.apk"
+  },
+  {
+    "appId": "smarttube",
+    "channel": "beta",
+    "version": "32.87",
+    "date": "2026-12-02T03:00:06.202Z",
+    "url": "https://github.com/yuliskov/SmartTube/releases/tag/32.87"
+  },
+  {
     "appId": "happ",
     "channel": "stable",
     "version": "4.13.0",

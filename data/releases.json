@@ -76,6 +76,42 @@
     ],
     "beta": [
       {
+        "version": "32.87",
+        "date": "2026-12-01T12:25:26Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.87",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.87/SmartTube_beta_32.87_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26839090,
+        "sha256": "eec1606964fff97e5c03cd6575471dbcdaacaa1fab068b7b90746c20d56a78cc"
+      },
+      {
+        "version": "32.87",
+        "date": "2026-12-01T12:25:26Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.87",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.87/SmartTube_beta_32.87_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25625420,
+        "sha256": "cb034f249107805336982e2bb0a71c3a693ff453370c3bc5d9802047d9efd920"
+      },
+      {
+        "version": "32.87",
+        "date": "2026-12-01T12:25:26Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.87",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.87/SmartTube_beta_32.87_universal.apk",
+        "arch": "Universal",
+        "size": 35501500,
+        "sha256": "bfea12616d4cf4c67691e141a7d9eb67a210ef983fbb831b2311aa56efcee67d"
+      },
+      {
+        "version": "32.87",
+        "date": "2026-12-01T12:25:26Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.87",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.87/SmartTube_beta_32.87_x86.apk",
+        "arch": "x86",
+        "size": 28503806,
+        "sha256": "e5c105b459c67c81e0ec0b46c86317f63fc772e915e4d78ecbc01fe3c7b127b2"
+      },
+      {
         "version": "32.86",
         "date": "2026-11-29T22:35:02Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.86",
@@ -328,6 +364,18 @@
   "lazymedia": {
     "stable": [
       {
+        "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/2bfdadc2a26415b3e6f5e9921a4ca722a1ac82b8/apks/LazyMediaDeluxe.apk",
+        "packageName": "com.lazycatsoftware.lmd",
+        "versionCode": 3483,
+        "version": "3.483",
+        "minSdk": 17,
+        "arch": "Universal",
+        "size": 11199001,
+        "sha256": "666de3e36d68789236bd079aebdffa02555b959f7b3aa72aadfe8185e71fcdbd",
+        "etag": "W/\"30a7b75939123bcc11da40bb55390aa3fc938184c4e9db6a10df9a73769497af\"",
+        "date": "2026-12-01T15:28:26Z"
+      },
+      {
         "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/6a4cdebcbf5ead41e483540a0f0140936a5cb2e0/apks/LazyMediaDeluxe.apk",
         "packageName": "com.lazycatsoftware.lmd",
         "versionCode": 3482,
@@ -366,7 +414,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-01T02:32:56.000Z"
+        "date": "2026-12-02T01:37:07.000Z"
       }
     ],
     "beta": [],
