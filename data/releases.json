@@ -297,6 +297,18 @@
     ],
     "beta": [
       {
+        "version": "4.14.0",
+        "date": "2026-12-03T06:26:59Z",
+        "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.14.0",
+        "url": "https://github.com/Happ-proxy/happ-android/releases/download/4.14.0/Happ_beta.apk",
+        "arch": "arm64-v8a / armeabi-v7a",
+        "size": 69556350,
+        "sha256": "a1bae4768fdba2a588332ab39c642dc4d9a21768d5e1b5c8622dbec1e724eaaf",
+        "minSdk": 24,
+        "packageName": "su.happ.proxyutility",
+        "versionCode": 1775
+      },
+      {
         "version": "4.13.0",
         "date": "2026-11-27T06:30:10Z",
         "page": "https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0",
@@ -325,6 +337,38 @@
   },
   "seena": {
     "stable": [
+      {
+        "version": "1.9.10",
+        "date": "2026-12-02T13:11:46.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.10.apk",
+        "arch": "Universal",
+        "size": 83007614,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.10",
+        "date": "2026-12-02T13:11:48.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.10-arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 30685074,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.10",
+        "date": "2026-12-02T13:11:46.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.10-armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 31073846,
+        "minSdk": 24
+      },
+      {
+        "version": "1.9.10",
+        "date": "2026-12-02T13:11:48.000Z",
+        "url": "https://seena.tv/updates/Seena-1.9.10-x86_64.apk",
+        "arch": "x86_64",
+        "size": 32425836,
+        "minSdk": 24
+      },
       {
         "version": "1.9.9",
         "date": "2026-11-15T14:04:01.000Z",
@@ -363,6 +407,18 @@
   },
   "lazymedia": {
     "stable": [
+      {
+        "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/b2fbe3a1571ef9f1c2088b8001ebdd0b00b47711/apks/LazyMediaDeluxe.apk",
+        "packageName": "com.lazycatsoftware.lmd",
+        "versionCode": 3485,
+        "version": "3.485",
+        "minSdk": 17,
+        "arch": "Universal",
+        "size": 11191135,
+        "sha256": "2ffb42f0377d6ce672168b6a96b36012aa1dfd3eca4da7680929a480dd0ebfc7",
+        "etag": "W/\"d0c7e362cf73e36c9f812cd0746f83dd59f59933db48e32bc4b734184765be9a\"",
+        "date": "2026-12-02T21:14:57Z"
+      },
       {
         "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/2bfdadc2a26415b3e6f5e9921a4ca722a1ac82b8/apks/LazyMediaDeluxe.apk",
         "packageName": "com.lazycatsoftware.lmd",
@@ -414,7 +470,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-02T01:37:07.000Z"
+        "date": "2026-12-03T06:55:06.000Z"
       }
     ],
     "beta": [],

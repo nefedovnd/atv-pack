@@ -2,6 +2,27 @@
   {
     "appId": "lazymedia",
     "channel": "stable",
+    "version": "3.485",
+    "date": "2026-12-03T07:47:44.282Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/b2fbe3a1571ef9f1c2088b8001ebdd0b00b47711/apks/LazyMediaDeluxe.apk"
+  },
+  {
+    "appId": "seena",
+    "channel": "stable",
+    "version": "1.9.10",
+    "date": "2026-12-03T07:47:43.456Z",
+    "url": "https://seena.tv/updates/Seena-1.9.10.apk"
+  },
+  {
+    "appId": "happ",
+    "channel": "beta",
+    "version": "4.14.0",
+    "date": "2026-12-03T07:47:38.030Z",
+    "url": "https://github.com/Happ-proxy/happ-android/releases/tag/4.14.0"
+  },
+  {
+    "appId": "lazymedia",
+    "channel": "stable",
     "version": "3.483",
     "date": "2026-12-02T03:00:17.965Z",
     "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/2bfdadc2a26415b3e6f5e9921a4ca722a1ac82b8/apks/LazyMediaDeluxe.apk"
