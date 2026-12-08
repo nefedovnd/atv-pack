@@ -76,6 +76,42 @@
     ],
     "beta": [
       {
+        "version": "32.93",
+        "date": "2026-12-07T16:02:47Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.93",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26916510,
+        "sha256": "75a0fecf3273b1c8520804288f97ccda7d49dd08112e9c0d4e6a59420527f548"
+      },
+      {
+        "version": "32.93",
+        "date": "2026-12-07T16:02:47Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.93",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25702845,
+        "sha256": "f7b75bee44b006e653a3f006cfaa293c523a6a414219c46651326f76e821f94d"
+      },
+      {
+        "version": "32.93",
+        "date": "2026-12-07T16:02:47Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.93",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_universal.apk",
+        "arch": "Universal",
+        "size": 35578917,
+        "sha256": "14446f16cb715216f99efc229188609d48152333700f1980db1577f56a44038c"
+      },
+      {
+        "version": "32.93",
+        "date": "2026-12-07T16:02:47Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.93",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.93/SmartTube_beta_32.93_x86.apk",
+        "arch": "x86",
+        "size": 28581240,
+        "sha256": "43df4c1b18f57e0bf7f7dd439ee578fb8c5a6f45536f38ec325e744a88f86390"
+      },
+      {
         "version": "32.87",
         "date": "2026-12-01T12:25:26Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.87",
@@ -470,7 +506,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-07T08:32:06.000Z"
+        "date": "2026-12-08T02:16:41.000Z"
       }
     ],
     "beta": [],

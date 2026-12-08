@@ -1,5 +1,12 @@
 [
   {
+    "appId": "smarttube",
+    "channel": "beta",
+    "version": "32.93",
+    "date": "2026-12-08T02:16:30.453Z",
+    "url": "https://github.com/yuliskov/SmartTube/releases/tag/32.93"
+  },
+  {
     "appId": "lazymedia",
     "channel": "stable",
     "version": "3.485",
