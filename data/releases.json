@@ -444,6 +444,18 @@
   "lazymedia": {
     "stable": [
       {
+        "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/72e5628fe55e002fa35af20fed42994fcac85fe4/apks/LazyMediaDeluxe.apk",
+        "packageName": "com.lazycatsoftware.lmd",
+        "versionCode": 3487,
+        "version": "3.487",
+        "minSdk": 17,
+        "arch": "Universal",
+        "size": 11205889,
+        "sha256": "5b3e6c1328c98e3df97a064ca49fc1c2944f46704152f220e0dc7e0dde674a91",
+        "etag": "W/\"4762db55c6fb5ec38c25840020eb1dbfb32df0a474f38af9e53ea4319f8a5773\"",
+        "date": "2026-12-11T00:30:04Z"
+      },
+      {
         "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/9ccf0853b637fb73d13db3249f7f6c80ad867744/apks/LazyMediaDeluxe.apk",
         "packageName": "com.lazycatsoftware.lmd",
         "versionCode": 3486,
@@ -518,7 +530,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-10T23:04:53.000Z"
+        "date": "2026-12-11T15:22:46.000Z"
       }
     ],
     "beta": [],

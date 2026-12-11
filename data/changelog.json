@@ -2,6 +2,13 @@
   {
     "appId": "lazymedia",
     "channel": "stable",
+    "version": "3.487",
+    "date": "2026-12-11T15:22:46.273Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/72e5628fe55e002fa35af20fed42994fcac85fe4/apks/LazyMediaDeluxe.apk"
+  },
+  {
+    "appId": "lazymedia",
+    "channel": "stable",
     "version": "3.486",
     "date": "2026-12-08T18:44:55.391Z",
     "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/9ccf0853b637fb73d13db3249f7f6c80ad867744/apks/LazyMediaDeluxe.apk"
