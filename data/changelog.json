@@ -1,5 +1,19 @@
 [
   {
+    "appId": "prisma",
+    "channel": "stable",
+    "version": "1.4.2",
+    "date": "2026-12-15T14:08:51.472Z",
+    "url": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.2"
+  },
+  {
+    "appId": "smarttube",
+    "channel": "stable",
+    "version": "32.97",
+    "date": "2026-12-15T14:08:49.338Z",
+    "url": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s"
+  },
+  {
     "appId": "smarttube",
     "channel": "beta",
     "version": "32.97",

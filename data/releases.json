@@ -2,6 +2,42 @@
   "smarttube": {
     "stable": [
       {
+        "version": "32.97",
+        "date": "2026-12-14T14:47:08Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26894064,
+        "sha256": "94162288943f9e19901f1cb2ac52f8d6d4ed8aa0b50da1a0a3a0438e042405b8"
+      },
+      {
+        "version": "32.97",
+        "date": "2026-12-14T14:47:08Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25680390,
+        "sha256": "fd5da3b3c83818431bcd994a44ecc3f5a4a8d8605d16ba40ab8fabf5f83d1f9f"
+      },
+      {
+        "version": "32.97",
+        "date": "2026-12-14T14:47:08Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_universal.apk",
+        "arch": "Universal",
+        "size": 35556465,
+        "sha256": "0942e84feef8beb3e1c31e6e03bfe403eaaa1b8b0e6dd203bedb42a9808d397a"
+      },
+      {
+        "version": "32.97",
+        "date": "2026-12-14T14:47:08Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_x86.apk",
+        "arch": "x86",
+        "size": 28558781,
+        "sha256": "c2bba5df736e749d560e809e48ac55cd4ba097ee10e68759e937945786a8b637"
+      },
+      {
         "version": "32.80",
         "date": "2026-11-19T13:56:02Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
@@ -297,6 +333,18 @@
   "prisma": {
     "stable": [
       {
+        "version": "1.4.2",
+        "date": "2026-12-14T15:36:36Z",
+        "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.2",
+        "url": "https://github.com/Sheinices/Prisma_TV/releases/download/v1.4.2/Prisma.v1.4.2.apk",
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 52489832,
+        "sha256": "ae10e19eb3e4c4eac387118dc3e52f81da5ed7fccf0ffa4ac9bf0fd4078dfdbf",
+        "minSdk": 16,
+        "packageName": "top.rootu.prisma",
+        "versionCode": 110
+      },
+      {
         "version": "1.4.1",
         "date": "2026-11-01T09:48:36Z",
         "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.1",
@@ -578,7 +626,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-14T14:15:49.000Z"
+        "date": "2026-12-15T14:09:00.000Z"
       }
     ],
     "beta": [],
