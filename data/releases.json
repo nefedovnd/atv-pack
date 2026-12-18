@@ -2,6 +2,42 @@
   "smarttube": {
     "stable": [
       {
+        "version": "32.99",
+        "date": "2026-12-18T10:20:27Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26895008,
+        "sha256": "d67be74193e4682a8d5c1287b6ebd5bae92f935036a63e5c0cdcdcf2faa167ba"
+      },
+      {
+        "version": "32.99",
+        "date": "2026-12-18T10:20:27Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25681348,
+        "sha256": "56b88d0f5c572687259b939cc94fdf1043eafce1611a6fde538d175adf87dd14"
+      },
+      {
+        "version": "32.99",
+        "date": "2026-12-18T10:20:27Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
+        "arch": "Universal",
+        "size": 35557414,
+        "sha256": "d488c752e1b44b04dcc0e557603ffbd45515840709aff853786da20e3b0342ff"
+      },
+      {
+        "version": "32.99",
+        "date": "2026-12-18T10:20:27Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_x86.apk",
+        "arch": "x86",
+        "size": 28559726,
+        "sha256": "336a531f9f27d23e2478605991ffe42752690f7fe0f809866756eda43db1d243"
+      },
+      {
         "version": "32.97",
         "date": "2026-12-14T14:47:08Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
@@ -706,7 +742,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-18T05:10:16.000Z"
+        "date": "2026-12-18T12:59:17.000Z"
       }
     ],
     "beta": [],
