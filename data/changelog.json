@@ -1,5 +1,12 @@
 [
   {
+    "appId": "lazymedia",
+    "channel": "stable",
+    "version": "3.490",
+    "date": "2026-12-19T12:29:38.344Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/9fd3d8d3423e25cccf14055f218e055509782818/apks/LazyMediaDeluxe.apk"
+  },
+  {
     "appId": "smarttube",
     "channel": "stable",
     "version": "32.99",
