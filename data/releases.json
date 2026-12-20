@@ -405,6 +405,18 @@
   "prisma": {
     "stable": [
       {
+        "version": "1.4.3",
+        "date": "2026-12-20T13:22:26Z",
+        "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.3",
+        "url": "https://github.com/Sheinices/Prisma_TV/releases/download/v1.4.3/Prisma.v1.4.3.apk",
+        "arch": "arm64-v8a / armeabi-v7a / x86 / x86_64",
+        "size": 52511869,
+        "sha256": "32df37c10c1a088d6331ee9a714ab3982a4e18834b49e4b66d5b14dc13dcfeeb",
+        "minSdk": 16,
+        "packageName": "top.rootu.prisma",
+        "versionCode": 111
+      },
+      {
         "version": "1.4.2",
         "date": "2026-12-14T15:36:36Z",
         "page": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.2",
@@ -754,7 +766,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-20T12:29:50.000Z"
+        "date": "2026-12-20T21:45:48.000Z"
       }
     ],
     "beta": [],

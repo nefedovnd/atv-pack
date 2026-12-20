@@ -1,5 +1,12 @@
 [
   {
+    "appId": "prisma",
+    "channel": "stable",
+    "version": "1.4.3",
+    "date": "2026-12-20T21:45:40.114Z",
+    "url": "https://github.com/Sheinices/Prisma_TV/releases/tag/v1.4.3"
+  },
+  {
     "appId": "lazymedia",
     "channel": "stable",
     "version": "3.490",
