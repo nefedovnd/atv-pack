@@ -1,5 +1,12 @@
 [
   {
+    "appId": "lazymedia",
+    "channel": "stable",
+    "version": "3.491",
+    "date": "2026-12-21T05:53:18.220Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/533544d2d1286d6d65d3e0ff1f8a4bea9b5d41eb/apks/LazyMediaDeluxe.apk"
+  },
+  {
     "appId": "prisma",
     "channel": "stable",
     "version": "1.4.3",
