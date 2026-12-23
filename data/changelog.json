@@ -1,5 +1,12 @@
 [
   {
+    "appId": "seena",
+    "channel": "stable",
+    "version": "1.10.1",
+    "date": "2026-12-23T14:03:35.938Z",
+    "url": "https://seena.tv/updates/Seena-1.10.1.apk"
+  },
+  {
     "appId": "lazymedia",
     "channel": "stable",
     "version": "3.491",
