@@ -543,7 +543,7 @@
     "stable": [
       {
         "version": "1.10.2",
-        "date": "2026-12-26T20:40:48.000Z",
+        "date": "2026-12-27T05:40:34.000Z",
         "url": "https://seena.tv/updates/Seena-1.10.2.apk",
         "arch": "Universal",
         "size": 83130540,
@@ -551,7 +551,7 @@
       },
       {
         "version": "1.10.2",
-        "date": "2026-12-26T21:30:32.000Z",
+        "date": "2026-12-27T04:30:33.000Z",
         "url": "https://seena.tv/updates/Seena-1.10.2-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 30807996,
@@ -559,7 +559,7 @@
       },
       {
         "version": "1.10.2",
-        "date": "2026-12-26T21:00:33.000Z",
+        "date": "2026-12-27T05:20:34.000Z",
         "url": "https://seena.tv/updates/Seena-1.10.2-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 31196768,
@@ -567,7 +567,7 @@
       },
       {
         "version": "1.10.2",
-        "date": "2026-12-26T21:10:33.000Z",
+        "date": "2026-12-27T05:50:34.000Z",
         "url": "https://seena.tv/updates/Seena-1.10.2-x86_64.apk",
         "arch": "x86_64",
         "size": 32548762,
@@ -708,6 +708,18 @@
   "lazymedia": {
     "stable": [
       {
+        "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/49b3eca2c517f5f92f06dbd9137246c7df72e9e8/apks/LazyMediaDeluxe.apk",
+        "packageName": "com.lazycatsoftware.lmd",
+        "versionCode": 3492,
+        "version": "3.492",
+        "minSdk": 17,
+        "arch": "Universal",
+        "size": 11170761,
+        "sha256": "846b2f8d98cb7e2ff074496b4fb071c96469113890ec5b925a754936f156786d",
+        "etag": "W/\"b71f168b26db7ec9504dc35b3c5afa6128f54af711c3bcd7c25d96976ca4be47\"",
+        "date": "2026-12-26T21:20:53Z"
+      },
+      {
         "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/533544d2d1286d6d65d3e0ff1f8a4bea9b5d41eb/apks/LazyMediaDeluxe.apk",
         "packageName": "com.lazycatsoftware.lmd",
         "versionCode": 3491,
@@ -842,7 +854,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-26T20:45:06.000Z"
+        "date": "2026-12-27T05:59:00.000Z"
       }
     ],
     "beta": [],
