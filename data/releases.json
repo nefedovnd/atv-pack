@@ -148,6 +148,78 @@
     ],
     "beta": [
       {
+        "version": "33.07",
+        "date": "2026-12-28T18:33:51Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07/SmartTube_beta_33.07_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26966590,
+        "sha256": "7057dd30a0c052b650c86bd38f94f163e0219cc145bf3fcd003d924a27d2dea5"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-28T18:33:51Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07/SmartTube_beta_33.07_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25752917,
+        "sha256": "3504f0b729cff5fdec3b2fe31c0a8e296da5cba1e17eb2ec6ab7e7ccd2db4554"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-28T18:33:51Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07/SmartTube_beta_33.07_universal.apk",
+        "arch": "Universal",
+        "size": 35628990,
+        "sha256": "e5889cf668b89fe12671e344c2ab4a2f302a8a8d9e63b5f472a8b812456d285f"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-28T18:33:51Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07/SmartTube_beta_33.07_x86.apk",
+        "arch": "x86",
+        "size": 28631304,
+        "sha256": "122bba88599f07adb3c6ac9b0c05e525a3c3a0e78876aa1265a20166b74f594a"
+      },
+      {
+        "version": "33.06",
+        "date": "2026-12-28T12:45:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.06",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.06/SmartTube_beta_33.06_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26960009,
+        "sha256": "fd1939a0088a9e1642706783c28f318d49aa96da71622ec70fca5f7695e479c7"
+      },
+      {
+        "version": "33.06",
+        "date": "2026-12-28T12:45:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.06",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.06/SmartTube_beta_33.06_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25746342,
+        "sha256": "725031f3a9ab499be5eda88e1bc2e855b7b6a007c1759f39a021000d44265447"
+      },
+      {
+        "version": "33.06",
+        "date": "2026-12-28T12:45:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.06",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.06/SmartTube_beta_33.06_universal.apk",
+        "arch": "Universal",
+        "size": 35622419,
+        "sha256": "6b98f8be67d1c5b1aac1e22b365dade9cc8a3e23556f3613edd27d4ce4d6af9a"
+      },
+      {
+        "version": "33.06",
+        "date": "2026-12-28T12:45:29Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.06",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.06/SmartTube_beta_33.06_x86.apk",
+        "arch": "x86",
+        "size": 28624738,
+        "sha256": "002dff0d4d813e48ea58bb76693cd399f86655de0c93f606d808fd76607294de"
+      },
+      {
         "version": "33.05",
         "date": "2026-12-27T16:17:22Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.05",
@@ -890,7 +962,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-28T06:42:40.000Z"
+        "date": "2026-12-28T22:40:49.000Z"
       }
     ],
     "beta": [],
