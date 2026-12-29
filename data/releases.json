@@ -2,6 +2,42 @@
   "smarttube": {
     "stable": [
       {
+        "version": "33.07",
+        "date": "2026-12-29T17:15:40Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 26939765,
+        "sha256": "4041dcf3795dbe1cd2469ac61d328082cd2cdd0ba14ecc9a23bbc6076a7dbeec"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-29T17:15:40Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 25726081,
+        "sha256": "4e620dbde3ce42f0ff5dd9ec09136f044aaa9971e7a7ede57f9cb7f9ac8e9dd7"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-29T17:15:40Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_universal.apk",
+        "arch": "Universal",
+        "size": 35602168,
+        "sha256": "ad42ef56e71aa1615e2403b0cf64b047b8ceda391d6615f459bae8d997525beb"
+      },
+      {
+        "version": "33.07",
+        "date": "2026-12-29T17:15:40Z",
+        "page": "https://github.com/yuliskov/SmartTube/releases/tag/33.07s",
+        "url": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_x86.apk",
+        "arch": "x86",
+        "size": 28604475,
+        "sha256": "0f4026d792252baf82593ba3ebdcbf9501dbbe64deb4a1176715f33386f4e640"
+      },
+      {
         "version": "32.99",
         "date": "2026-12-18T10:20:27Z",
         "page": "https://github.com/yuliskov/SmartTube/releases/tag/32.99s",
@@ -650,6 +686,38 @@
   "seena": {
     "stable": [
       {
+        "version": "1.10.3",
+        "date": "2026-12-29T17:30:04.000Z",
+        "url": "https://seena.tv/updates/Seena-1.10.3.apk",
+        "arch": "Universal",
+        "size": 83729765,
+        "minSdk": 24
+      },
+      {
+        "version": "1.10.3",
+        "date": "2026-12-29T17:30:06.000Z",
+        "url": "https://seena.tv/updates/Seena-1.10.3-arm64-v8a.apk",
+        "arch": "arm64-v8a",
+        "size": 31098722,
+        "minSdk": 24
+      },
+      {
+        "version": "1.10.3",
+        "date": "2026-12-29T17:30:06.000Z",
+        "url": "https://seena.tv/updates/Seena-1.10.3-armeabi-v7a.apk",
+        "arch": "armeabi-v7a",
+        "size": 31455844,
+        "minSdk": 24
+      },
+      {
+        "version": "1.10.3",
+        "date": "2026-12-29T17:30:07.000Z",
+        "url": "https://seena.tv/updates/Seena-1.10.3-x86_64.apk",
+        "arch": "x86_64",
+        "size": 32825589,
+        "minSdk": 24
+      },
+      {
         "version": "1.10.2",
         "date": "2026-12-27T11:40:40.000Z",
         "url": "https://seena.tv/updates/Seena-1.10.2.apk",
@@ -962,7 +1030,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2026-12-29T06:26:20.000Z"
+        "date": "2026-12-29T20:08:25.000Z"
       }
     ],
     "beta": [],
