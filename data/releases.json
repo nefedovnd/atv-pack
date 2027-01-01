@@ -687,7 +687,7 @@
     "stable": [
       {
         "version": "1.11.1",
-        "date": "2026-12-31T13:45:03.000Z",
+        "date": "2026-12-31T13:50:06.000Z",
         "url": "https://seena.tv/updates/Seena-1.11.1.apk",
         "arch": "Universal",
         "size": 83813701,
@@ -695,7 +695,7 @@
       },
       {
         "version": "1.11.1",
-        "date": "2026-12-31T13:45:05.000Z",
+        "date": "2026-12-31T13:50:19.000Z",
         "url": "https://seena.tv/updates/Seena-1.11.1-arm64-v8a.apk",
         "arch": "arm64-v8a",
         "size": 31182658,
@@ -703,7 +703,7 @@
       },
       {
         "version": "1.11.1",
-        "date": "2026-12-31T13:45:05.000Z",
+        "date": "2026-12-31T13:50:21.000Z",
         "url": "https://seena.tv/updates/Seena-1.11.1-armeabi-v7a.apk",
         "arch": "armeabi-v7a",
         "size": 31539780,
@@ -711,7 +711,7 @@
       },
       {
         "version": "1.11.1",
-        "date": "2026-12-31T13:45:06.000Z",
+        "date": "2026-12-31T13:50:24.000Z",
         "url": "https://seena.tv/updates/Seena-1.11.1-x86_64.apk",
         "arch": "x86_64",
         "size": 32909525,
@@ -1074,7 +1074,7 @@
         "size": 31744753,
         "sha256": "df570857cebbe7576c0619e18b390cb4171854f1b1c8677e0cb757d5fcdc18ef",
         "etag": null,
-        "date": "2027-01-01T06:57:13.000Z"
+        "date": "2027-01-01T19:02:13.000Z"
       }
     ],
     "beta": [],
