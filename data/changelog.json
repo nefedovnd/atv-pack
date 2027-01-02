@@ -1,5 +1,12 @@
 [
   {
+    "appId": "lazymedia",
+    "channel": "stable",
+    "version": "3.494",
+    "date": "2027-01-02T06:44:21.349Z",
+    "url": "https://raw.githubusercontent.com/lazycatsoft/lmd/691162d3dbada89860f9747b739cbf4c9add132c/apks/LazyMediaDeluxe.apk"
+  },
+  {
     "appId": "seena",
     "channel": "stable",
     "version": "1.11.1",
